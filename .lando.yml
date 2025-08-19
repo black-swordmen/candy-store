@@ -1,0 +1,7 @@
+name: my-php-app
+recipe: lamp
+config:
+  webroot: public
+  php: '8.1'
+  via: apache
+  database: mysql:5.7

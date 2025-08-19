@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "Анна Сладкая",
+        "age": 23,
+        "photoUrl": "https://konti.ua/download/golden-lily-trufie_1.jpg",
+        "description": "lorem ipsum dolor sit amet",
+        "services": ["lorem", "ipsum", "dolor"]
+    },
+    {
+        "id": 2,
+        "name": "Мария Конфетная",
+        "age": 21,
+        "photoUrl": "https://konti.ua/download/golden-lily-trufie_1.jpg",
+        "description": "lorem ipsum dolor sit amet",
+        "services": ["lorem", "ipsum", "dolor"]
+    },
+    {
+        "id": 3,
+        "name": "Елена Шоколадная",
+        "age": 25,
+        "photoUrl": "https://konti.ua/download/golden-lily-trufie_1.jpg",
+        "description": "lorem ipsum dolor sit amet",
+        "services": ["lorem", "ipsum", "dolor"]
+    },
+    {
+        "id": 4,
+        "name": "Ольга Ванильная",
+        "age": 22,
+        "photoUrl": "https://konti.ua/download/golden-lily-trufie_1.jpg",
+        "description": "lorem ipsum dolor sit amet",
+        "services": ["lorem", "ipsum", "dolor"]
+    },
+    {
+        "id": 5,
+        "name": "Ирина Карамельная",
+        "age": 24,
+        "photoUrl": "https://konti.ua/download/golden-lily-trufie_1.jpg",
+        "description": "lorem ipsum dolor sit amet",
+        "services": ["lorem", "ipsum", "dolor"]
+    }
+]
